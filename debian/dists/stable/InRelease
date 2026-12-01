@@ -5,34 +5,34 @@ Origin: RMUX
 Label: RMUX
 Suite: stable
 Codename: stable
-Date: Wed, 05 Aug 2026 03:53:17 +0000
+Date: Tue, 01 Dec 2026 15:06:22 +0000
 Architectures: amd64 arm64
 Components: main
 Description: RMUX APT repository
 Acquire-By-Hash: yes
 MD5Sum:
- 4e8e00f2de4038da4ca077b08fb3df7b             1174 main/binary-amd64/Packages
- 4b20ad8b0ced10699903aca9ae481e12              531 main/binary-amd64/Packages.gz
- 404a7c8e5aec29bd72f8cbecc86943bc             1174 main/binary-arm64/Packages
- 2b5108bcd48c0fe97a7ca49cfea9e69c              529 main/binary-arm64/Packages.gz
+ 89d79987fc096465bd94c4f865e91f88             1176 main/binary-amd64/Packages
+ 7dd3c6ef750bb1a3047d1dee88c7770c              524 main/binary-amd64/Packages.gz
+ e5573eb3717694322771533f95d3ac2a             1176 main/binary-arm64/Packages
+ cd9b28e1d639b6dd92e3639781a3806c              524 main/binary-arm64/Packages.gz
 SHA256:
- 76abc0101c3c0c9b4e6b13505131736eba8200d8a0d942525e2a39b8d916700d             1174 main/binary-amd64/Packages
- 87c2d19aba5abbf3c9e11cbc5846fc4c6c454742e2a873dd5220cf782dee0918              531 main/binary-amd64/Packages.gz
- 6878eac7388d84369fd67ff197e1b6e59ecd7a01e94998f641ce3e606fe6c5f8             1174 main/binary-arm64/Packages
- 2baa10d5bc271ac1042094cd61619ef303e42a0cf203a735c811e5610f77077e              529 main/binary-arm64/Packages.gz
+ df20f994524f64601de3d13adf2318c87438c4c79bc7a97286bef5704641c94d             1176 main/binary-amd64/Packages
+ 3302b789938f52979207f47b4d88bde39618c944b2933094e5ed1ba5a1993e72              524 main/binary-amd64/Packages.gz
+ b321aad9e8fd80106574291b81c6fa2fbbefd0ffed3cf10022cc7f7ba88a5813             1176 main/binary-arm64/Packages
+ 600783ad3a3b182342cf47b7bacc72dc8fe4dbd70f1cd6d71fbd97d72b7bf46f              524 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCAAdFiEEtR5IqeU08QgWYnACISlgwHzr5aEFAmpys60ACgkQISlgwHzr
-5aGclg//RC+EBoutQenc8Htvc9LLs14ANcl3MygxSclZx0Xz62Rl1OSNQGsbyYZb
-7k9QdsQxyymJLWwnhsxt8zuRzYcnp7Gg83P8pjPUrvnB/ZNK7a1s8uEivcY0KC0y
-ILnAf1kydFebHyamPQfuktH7FocYJdefYizz99c+Szue6yZ8GEbk4OAN1zy4GXl2
-zHx90JFCgMcNvPBr28kz5Otreds8gHNgiS333AMAZn2OVMW1HU+CtH1ujXIFCdCJ
-2Nt/2xGgUkWJsUnfXuT7A8iOKlj9aJ84p1J0oJ32UZNPS3Qt4RGivLhW9ie/C0aQ
-NFaaTzZAriCe+Rr1WQSBZ+YX2zuumZ8OXZnplp1sc/+i9JtMAJhfrRLCj7iJP22H
-uUn+rX26QDjFZNe8iIPE3PhA4IALQGgsh2X9rUnWK/nvJ2Qxu2zumJJ+mmChrBwX
-BgmELx5Vkk/SIRujIQ1WTSIqr8NdjiobF1AVkCK3fGiF1Qg/FihgFVwrhoTpxOys
-LJWSQcFCv2emBv5Rixs2R3uvPGiXtsgMb2kbGZUYk+/oKimq9pduH0bNX6MgkS6M
-DW+6giIUCVBZWh9OWeRyFe6B5sqUJH3jV7lbjJqUWYNmzglI9EcGg2D2YYcQ3l0N
-dMGcIgqemx44+KsHYvtoXrr/9i8ZC9lmyC8xCvP5zVjoOVXlSys=
-=RAJJ
+iQIzBAEBCAAdFiEEtR5IqeU08QgWYnACISlgwHzr5aEFAmsO4m4ACgkQISlgwHzr
+5aEHdA/9Hl5hLqDqdYX61kzMu/QEMfabLzgvcIjkVyw1qU7hs4PuXMQqzvT5T8zo
+M5JUFMTjzwvN4SbtZvDUwvVpeXuK9ewaPNoBKqiFBstgv7hgoFPyv50Vs7DUEi+Z
+Y3hyArega5tzWTHTgc0uus8qNhEenv3mOhaVBXdeBX0s9WKChniN+ZMtlQXKhsq8
+b9xzRCiZB96MOHMTBg4pcHZ2ZRznx5jE779GAjjzPtexnLflltqTQs/s2r3lhYib
+frhP6Acez7SEDDCHFlMqJcXWD262QI8GYK2le+nHgIpjI+DweITTB1y1w6zdnjYX
+de3XKeNfaECXPLtuTRsIG5CKUxiITVVl1NyYNPUbgIHnH1gMkPPnJB63IE4+JL8g
+FQQdlRSRuXBfm2SgiGnN+9McIu6Jgwm/7xwSuNELzUlEi15yiU1uT8p8ZYQ/cpOI
+NvPc2F0DAHY2I/olSbJJgh1ZzyuT4LKeUi2JgZDvMB/0TM6+EnnHWB9px68wVhTr
+RDSkZ6rFpDGpQMQ/NLzh8HTv2jX05oJVXpg2IeCpPZDyLYBcJZ1ert3X2VIx6hHT
+YpJQ/D67qrhzcmAP+SOklWRHngz1Ej45HtcqXuYwYuR7BXOoXwVGZWgnYPIhmm+W
+2As0410UneouEmkzCq9BYHckVk5/gZbMAEPW4ffKe31gRvxbkGM=
+=pqpn
 -----END PGP SIGNATURE-----
