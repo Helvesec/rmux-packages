@@ -2,18 +2,18 @@ Origin: RMUX
 Label: RMUX
 Suite: stable
 Codename: stable
-Date: Tue, 01 Dec 2026 15:06:22 +0000
+Date: Tue, 29 Dec 2026 00:38:04 +0000
 Architectures: amd64 arm64
 Components: main
 Description: RMUX APT repository
 Acquire-By-Hash: yes
 MD5Sum:
- 89d79987fc096465bd94c4f865e91f88             1176 main/binary-amd64/Packages
- 7dd3c6ef750bb1a3047d1dee88c7770c              524 main/binary-amd64/Packages.gz
- e5573eb3717694322771533f95d3ac2a             1176 main/binary-arm64/Packages
- cd9b28e1d639b6dd92e3639781a3806c              524 main/binary-arm64/Packages.gz
+ 7d12d392ef2b9899f02a3aaab0551db1             1176 main/binary-amd64/Packages
+ 2cc462a67009e981242faa18c1b5b2b5              524 main/binary-amd64/Packages.gz
+ c75ec13c1a75fcca417d971c4674fa70             1176 main/binary-arm64/Packages
+ aaeb5f9c7ba31c4dae6af7013043f2e3              526 main/binary-arm64/Packages.gz
 SHA256:
- df20f994524f64601de3d13adf2318c87438c4c79bc7a97286bef5704641c94d             1176 main/binary-amd64/Packages
- 3302b789938f52979207f47b4d88bde39618c944b2933094e5ed1ba5a1993e72              524 main/binary-amd64/Packages.gz
- b321aad9e8fd80106574291b81c6fa2fbbefd0ffed3cf10022cc7f7ba88a5813             1176 main/binary-arm64/Packages
- 600783ad3a3b182342cf47b7bacc72dc8fe4dbd70f1cd6d71fbd97d72b7bf46f              524 main/binary-arm64/Packages.gz
+ 700a24dc34b7cd2b0fb0b39ed3b705ec10a4c644923eca70e0ed1aa88ca55bb9             1176 main/binary-amd64/Packages
+ 0057045a1ee7a648c3a442876a1d1de160fded31ca150316e9c71e302fae37d1              524 main/binary-amd64/Packages.gz
+ 77b026e82ffb25c6bde911ee4aa0f15cff836bd29cc4f6ddd1d0c908b14cbcda             1176 main/binary-arm64/Packages
+ 437e35f9b0698a743f36ae6e45b31c52d696b789937c7f5ea4344b184de8cff3              526 main/binary-arm64/Packages.gz

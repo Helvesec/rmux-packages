@@ -1,21 +1,4 @@
 Package: rmux
-Version: 0.10.0
-Section: utils
-Priority: optional
-Architecture: arm64
-Installed-Size: 30860
-Maintainer: Helvesec <release@rmux.io>
-Depends: libc6 (>= 2.30), libgcc-s1 (>= 3.0)
-Homepage: https://rmux.io
-Description: Terminal multiplexer with a tmux-style CLI
- RMUX is a local terminal multiplexer with a tmux-compatible command surface,
- a daemon runtime, a Rust SDK, and native Windows support.
-Filename: pool/main/r/rmux/rmux_0.10.0_arm64.deb
-Size: 11235360
-MD5sum: 58054dd8d1e5f43542abd960c222c3f5
-SHA256: a0b1c760ea1fa840551fe117c2776d4a85c54099ac7b788d6d51e89da0c803f3
-
-Package: rmux
 Version: 0.11.0
 Section: utils
 Priority: optional
@@ -31,4 +14,21 @@ Filename: pool/main/r/rmux/rmux_0.11.0_arm64.deb
 Size: 13876392
 MD5sum: 568eacabd646e922eedf97fb30bdd9b2
 SHA256: 64c050c6edfde006c52d11cd435a6bc3cecbccbc180a1360d528101053361b8d
+
+Package: rmux
+Version: 0.11.1
+Section: utils
+Priority: optional
+Architecture: arm64
+Installed-Size: 38924
+Maintainer: Helvesec <release@rmux.io>
+Depends: libc6 (>= 2.30), libgcc-s1 (>= 3.0)
+Homepage: https://rmux.io
+Description: Terminal multiplexer with a tmux-style CLI
+ RMUX is a local terminal multiplexer with a tmux-compatible command surface,
+ a daemon runtime, a Rust SDK, and native Windows support.
+Filename: pool/main/r/rmux/rmux_0.11.1_arm64.deb
+Size: 13952488
+MD5sum: daf5617ff43b0462c3c04600c8e0cc24
+SHA256: 7710f9b77d838fa418eaba75934becaee2c5bc6e067d2d73da094a31e4483cf8
 
